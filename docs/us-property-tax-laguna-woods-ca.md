@@ -1,0 +1,13 @@
+# Property Taxes in Laguna Woods, CA: $2,713 a Year (0.69%)
+
+> The typical homeowner in Laguna Woods, CA pays $2,713 a year in property taxes, or 0.69% of the value of a typical home ($394,600). That is 13% less than…
+
+## Highlights
+
+1. How much are property taxes in Laguna Woods? The median is $2,713 a year, or 0.69% of the home’s value.
+2. Are property taxes high in Laguna Woods? Owners pay 0.69% of home value, against 0.70% in California and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in Laguna Woods? About $2,063 a year, or $172 a month, at a rate of 0.69%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/laguna-woods-ca](https://www.aptologia.com/us/property-tax/laguna-woods-ca)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
